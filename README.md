@@ -1,20 +1,24 @@
 # Hi there, I'm Cleyton! 👋
 
-I am a **Senior Software Engineer & Tech Lead** focused on designing and implementing highly resilient, scalable, and cloud-native backend systems. My expertise lies in architecting robust integration engines and distributed ecosystem architectures.
+I'm a **Senior Software Engineer** building cloud-native .NET systems: event-driven microservices and enterprise integrations on Azure and Kubernetes. At Simpress, I led the modernization of an integration engine that processes **3M+ transactions per day**, cutting deployment time by 80%, and I mentor engineers on code review, clean code and testing practices.
 
-### 🛠️ What I'm currently working on:
-- 🌐 [My Personal Portfolio](https://cleytonrs.github.io/portfolio/) — A deep dive into my core engineering cases and architectural designs.
-- 🚀 Optimizing high-scale data pipelines and cloud-native communication patterns.
-- 📦 Developing production-ready architectural frameworks.
+### 🧰 What I work with
+- **Backend & APIs:** C#, .NET, ASP.NET Core, REST APIs, JWT bearer & API key authentication, SignalR
+- **Architecture:** Microservices, Event-Driven Architecture, Enterprise Integrations
+- **Cloud & DevOps:** Azure, Azure DevOps, Kubernetes, Docker, CI/CD
+- **Data & Messaging:** SQL Server, MongoDB, Azure Service Bus, RabbitMQ
+- **Performance:** SQL Server query tuning, API performance optimization
+- **Frontend:** Angular, TypeScript
+- **AI-Assisted Development:** Kiro, GitHub Copilot
 
-### 🧰 Tech Stack & Expertise:
-- **Languages & Frameworks:** C# / .NET, JavaScript, TypeScript, Node.js (Adaptable to ecosystem needs)
-- **Architecture & Cloud:** Microservices, Event-Driven Architecture, CQRS, Azure, Kubernetes, Docker.
-- **Data & Integrations:** Message Brokers (RabbitMQ, Azure Service Bus), SQL & NoSQL Databases, Resilient Integration Engines.
+### 📂 Featured projects
+- [**quiz-api**](https://github.com/cleytonrs/quiz-api) — .NET 9 REST API with ASP.NET Core Identity + JWT, EF Core, FluentValidation and property-based tests (xUnit + FsCheck).
+- [**quiz-web**](https://github.com/cleytonrs/quiz-web) — Angular 21 SPA (Signals, lazy-loaded modules) that consumes quiz-api, tested with Vitest + fast-check.
+- [**portfolio**](https://github.com/cleytonrs/portfolio) — Anonymized case studies from my work and my résumé.
 
-### 📫 Connect with me:
+### 🌎 Open to
+Remote Senior Software Engineer / Senior .NET roles with US-based teams. Based in Brazil (UTC-3, full overlap with US Eastern hours).
+
+### 📫 Connect with me
 - **LinkedIn:** [linkedin.com/in/cleytonrodriguessoares](https://www.linkedin.com/in/cleytonrodriguessoares/)
-- **Portfolio & Resume:** [cleytonrs.github.io/portfolio](https://cleytonrs.github.io/portfolio/)
-
----
-*"Simplicity is the ultimate sophistication. Building reliable systems, one commit at a time."*
+- **Portfolio & Résumé:** [cleytonrs.github.io/portfolio](https://cleytonrs.github.io/portfolio/)
