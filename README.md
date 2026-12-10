@@ -12,7 +12,7 @@ I'm a **Senior Software Engineer** building cloud-native .NET systems: event-dri
 - **AI-Assisted Development:** Kiro, GitHub Copilot
 
 ### 📂 Featured projects
-- [**quiz-api**](https://github.com/cleytonrs/quiz-api) — .NET 9 REST API with ASP.NET Core Identity + JWT, EF Core, FluentValidation and property-based tests (xUnit + FsCheck).
+- [**quiz-api**](https://github.com/cleytonrs/quiz-api) — .NET 10 REST API with ASP.NET Core Identity + JWT, EF Core, FluentValidation and property-based tests (xUnit + FsCheck).
 - [**quiz-web**](https://github.com/cleytonrs/quiz-web) — Angular 21 SPA (Signals, lazy-loaded modules) that consumes quiz-api, tested with Vitest + fast-check.
 - 🚀 **[Live demo](https://salmon-island-08ae0690f.3.azurestaticapps.net)** · [API docs](https://quiz-api.victoriouswater-e6851186.centralus.azurecontainerapps.io/swagger) — both deployed on Azure (Container Apps, Static Web Apps, Azure SQL) via GitHub Actions CI/CD with OIDC.
 - [**portfolio**](https://github.com/cleytonrs/portfolio) — Anonymized case studies from my work and my résumé.
