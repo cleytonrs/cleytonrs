@@ -9,7 +9,7 @@ I'm a **Senior Software Engineer** building cloud-native .NET systems: event-dri
 - **Data & Messaging:** SQL Server, MongoDB, Azure Service Bus, RabbitMQ
 - **Performance:** SQL Server query tuning, API performance optimization
 - **Frontend:** Angular, TypeScript
-- **AI-Assisted Development:** Kiro, GitHub Copilot
+- **AI-Assisted Development:** Kiro, GitHub Copilot, Claude
 
 ### 📂 Featured projects
 - [**quiz-api**](https://github.com/cleytonrs/quiz-api) — .NET 10 REST API with ASP.NET Core Identity + JWT, EF Core, FluentValidation and property-based tests (xUnit + FsCheck).
